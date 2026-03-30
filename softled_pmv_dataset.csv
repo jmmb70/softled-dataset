@@ -1,0 +1,6 @@
+﻿panel_id,location,road_type,status,luminance_cd_m2,temperature_c,incident_type,last_update
+PMV001,Barcelona,Ronda Litoral,OK,8500,42,NONE,2026-03-30T10:00:00
+PMV002,Madrid,M30,WARNING,7200,48,LOW_VISIBILITY,2026-03-30T10:00:00
+PMV003,Valencia,A7,OK,9100,39,NONE,2026-03-30T10:00:00
+PMV004,Sevilla,A49,ERROR,0,55,POWER_FAILURE,2026-03-30T10:00:00
+PMV005,Zaragoza,Z40,OK,8700,41,NONE,2026-03-30T10:00:00
